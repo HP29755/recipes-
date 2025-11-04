@@ -3,7 +3,7 @@
 ## Ingredients
 
 * avocado 
-* lemon 
+* lime 
 * salt
 * chopped tomatoes
 * black pepper
